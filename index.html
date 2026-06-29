@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModernStore - Ишенген Онлайн Дүкөнү</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ==========================================
+         HEADER / БАШТАЛГЫЧЫ - Навигация
+         ========================================== -->
+    <header class="header">
+        <div class="header-container">
+            <!-- Логотип -->
+            <div class="logo">
+                <span class="logo-icon">🛍️</span>
+                <span class="logo-text">ModernStore</span>
+            </div>
+
+            <!-- Издөө / Search Bar -->
+            <div class="search-bar">
+                <input 
+                    type="text" 
+                    class="search-input" 
+                    placeholder="Товар издөө..."
+                    id="searchInput"
+                >
+                <button class="search-btn">🔍</button>
+            </div>
+
+            <!-- Оң жактагы баскычтар -->
+            <div class="header-actions">
+                <!-- Профиль -->
+                <button class="header-btn" id="profileBtn" title="Профилим">
+                    👤 Профилим
+                </button>
+
+                <!-- Себет (Корзина) -->
+                <button class="header-btn cart-btn" id="cartBtn" title="Себет">
+                    🛒 Себет
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION / БАШКЫ БАННЕР
+         ========================================== -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Жыл бойундагы Арзандатуулар</h1>
+            <p class="hero-subtitle">Сайт товарларында 50% чейин арзан баа!</p>
+            <button class="hero-btn">🎉 Сатып алуу</button>
+        </div>
+        <div class="hero-image">
+            <div class="hero-decoration">✨ SALE 50% OFF ✨</div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         PRODUCTS SECTION / ТОВАРЛАР БӨЛҮМҮ
+         ========================================== -->
+    <main class="main-content">
+        <section class="products-section">
+            <div class="section-header">
+                <h2 class="section-title">Популярдуу Товарлар</h2>
+                <p class="section-subtitle">Эң жакшы сатылган товарлар</p>
+            </div>
+
+            <!-- Товарлардын Сеткасы -->
+            <div class="products-grid" id="productsGrid">
+                <!-- JavaScript аркылуу динамикалык түрдө толтурулат -->
+            </div>
+        </section>
+    </main>
+
+    <!-- ==========================================
+         SHOPPING CART SIDEBAR / СЕБЕТТИН МЕНЮ
+         ========================================== -->
+    <aside class="cart-sidebar" id="cartSidebar">
+        <!-- Жабуу баскычы -->
+        <button class="cart-close" id="cartClose">✕</button>
+
+        <div class="cart-header">
+            <h3>🛒 Менин Себетим</h3>
+        </div>
+
+        <!-- Себеттин ичиндеги товарлар -->
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">
+                <p>Себет бош</p>
+                <small>Товар кошуп баштайлы!</small>
+            </div>
+        </div>
+
+        <!-- Себеттин Сүммасы -->
+        <div class="cart-footer">
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Аралыктар:</span>
+                    <span id="subtotal">0.00 сом</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка:</span>
+                    <span id="shipping">50.00 сом</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Жалпы:</span>
+                    <span id="total">0.00 сом</span>
+                </div>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">💳 Төлөө</button>
+            <button class="continue-shopping-btn" id="continueShopping">← Сатып алууну улантуу</button>
+        </div>
+    </aside>
+
+    <!-- Себеттин Фон (Overlay) -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- ==========================================
+         FOOTER / ПОЖИМДИГИ БӨЛҮМҮ
+         ========================================== -->
+    <footer class="footer">
+        <div class="footer-content">
+            <!-- Компания маалымат -->
+            <div class="footer-section">
+                <h4>🏢 Компания</h4>
+                <ul>
+                    <li><a href="#about">Биз жөнүндө</a></li>
+                    <li><a href="#services">Кызматтар</a></li>
+                    <li><a href="#careers">Жумуш</a></li>
+                    <li><a href="#blog">Блог</a></li>
+                </ul>
+            </div>
+
+            <!-- Колдоо -->
+            <div class="footer-section">
+                <h4>📞 Байланыш</h4>
+                <ul>
+                    <li><a href="tel:+996312345678">+996 (312) 345-678</a></li>
+                    <li><a href="mailto:support@modernstore.kg">support@modernstore.kg</a></li>
+                    <li>Бишкек, Киргизия</li>
+                </ul>
+            </div>
+
+            <!-- Социалдык Тармактар -->
+            <div class="footer-section">
+                <h4>🌐 Социалдык</h4>
+                <div class="social-links">
+                    <a href="#facebook" class="social-icon">f</a>
+                    <a href="#twitter" class="social-icon">𝕏</a>
+                    <a href="#instagram" class="social-icon">📷</a>
+                    <a href="#linkedin" class="social-icon">in</a>
+                </div>
+            </div>
+
+            <!-- Байланыштуу -->
+            <div class="footer-section">
+                <h4>⚖️ Укукта</h4>
+                <ul>
+                    <li><a href="#privacy">Жергилик Саясаты</a></li>
+                    <li><a href="#terms">Пайдалануу Шарттары</a></li>
+                    <li><a href="#cookies">Cookies</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2024-2025 ModernStore. Бардык укуктар корголгон. | Дизайн: Modern Web Team</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript файлын туташтыр -->
+    <script src="script.js"></script>
+</body>
+</html>
